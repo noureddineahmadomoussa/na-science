@@ -1,0 +1,15 @@
+{
+  "titre": "Rotation d'un solide autour d'un axe fixe — fiche de révision",
+  "niveau": "1bac",
+  "matiere": "physique",
+  "chapitre": "Mouvement de rotation d'un solide",
+  "type": "fiche",
+  "date": "2026-11-15",
+  "description": "Abscisse angulaire, vitesse angulaire, relation v = R·ω, mouvement de rotation uniforme, période et fréquence.",
+  "pdf": "",
+  "video": "",
+  "demo": true,
+  "visible": true,
+  "contenu": "## 1. Définition\n\n:::definition\nUn solide est en **rotation autour d'un axe fixe** lorsque chacun de ses points, hors de l'axe, décrit un cercle centré sur cet axe, dans un plan perpendiculaire à l'axe.\n:::\n\n## 2. Repérage d'un point\n\n$$ s = R \\cdot \\theta $$\n> s : abscisse curviligne (m) ; R : rayon de la trajectoire (m) ; θ : abscisse angulaire (rad)\n\n## 3. Vitesse angulaire\n\n$$ \\omega = \\frac{\\Delta\\theta}{\\Delta t} \\qquad v = R \\cdot \\omega $$\n> ω en rad/s ; v en m/s\n\nTous les points du solide ont la **même vitesse angulaire** ω ; leur vitesse linéaire v augmente avec leur distance R à l'axe.\n\n## 4. Rotation uniforme\n\n$$ \\theta(t) = \\omega \\cdot t + \\theta_0 \\qquad T = \\frac{2\\pi}{\\omega} \\qquad f = \\frac{1}{T} \\qquad \\omega = 2\\pi \\cdot f $$\n\nNombre de tours effectués pendant une rotation d'angle Δθ : $n = \\frac{\\Delta\\theta}{2\\pi}$.\n\n:::attention\n**À éviter :** utiliser des tours par minute directement. Pour N en tr/min : $\\omega = \\frac{2\\pi \\cdot N}{60}$ en rad/s. Les angles se calculent en radians.\n:::",
+  "exercices": []
+}

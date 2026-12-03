@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-label="Illustration : atome, orbites électroniques, onde et trajectoire">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#5FE1FA" stop-opacity=".55"/>
+      <stop offset=".45" stop-color="#19C3E6" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#19C3E6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="orb" x1="0" x2="1">
+      <stop offset="0" stop-color="#19C3E6" stop-opacity=".1"/>
+      <stop offset=".5" stop-color="#7FE6FA" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#19C3E6" stop-opacity=".15"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" x2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#FFFFFF" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#19C3E6" stop-opacity=".9"/>
+    </linearGradient>
+    <radialGradient id="pr" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#B9F3FF"/><stop offset="1" stop-color="#14A9CC"/></radialGradient>
+    <radialGradient id="ne" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#9FB3D1"/></radialGradient>
+    <radialGradient id="el" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#7FE6FA"/><stop offset="1" stop-color="#19C3E6" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#9FB3D1" opacity=".16"/></pattern>
+  </defs>
+
+  <rect width="800" height="640" fill="url(#grid)"/>
+
+  <!-- Trajectoire parabolique (chronophotographie) -->
+  <g fill="none" stroke="#9FB3D1" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="3 7">
+    <path d="M60 520 Q 230 40 420 300"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="60" cy="520" r="4" opacity=".35"/><circle cx="102" cy="410" r="4" opacity=".42"/>
+    <circle cx="146" cy="330" r="4" opacity=".5"/><circle cx="192" cy="278" r="4" opacity=".58"/>
+    <circle cx="240" cy="254" r="4" opacity=".66"/><circle cx="290" cy="257" r="4" opacity=".74"/>
+  </g>
+
+  <!-- Formules discrètes -->
+  <g font-family="Inter, 'Segoe UI', Arial, sans-serif" fill="#C9D6EA" font-style="italic">
+    <text x="70" y="120" font-size="22" opacity=".42">F = G·m<tspan font-size="14" dy="6">A</tspan><tspan dy="-6">·m</tspan><tspan font-size="14" dy="6">B</tspan><tspan dy="-6"> / d²</tspan></text>
+    <text x="560" y="78" font-size="20" opacity=".36">E = m·c²</text>
+    <text x="600" y="590" font-size="20" opacity=".36">v = λ·f</text>
+    <text x="96" y="604" font-size="20" opacity=".3">n = m / M</text>
+  </g>
+
+  <!-- Atome -->
+  <g transform="translate(480 330)">
+    <circle r="190" fill="url(#glow)"/>
+    <g fill="none" stroke="url(#orb)" stroke-width="2.4">
+      <ellipse rx="250" ry="78"/>
+      <ellipse rx="250" ry="78" transform="rotate(60)"/>
+      <ellipse rx="250" ry="78" transform="rotate(-60)"/>
+    </g>
+    <g fill="none" stroke="#FFFFFF" stroke-opacity=".12" stroke-width="1">
+      <ellipse rx="292" ry="104" transform="rotate(30)"/>
+    </g>
+    <!-- Noyau -->
+    <g>
+      <circle cx="-13" cy="-8" r="15" fill="url(#pr)"/>
+      <circle cx="12" cy="-12" r="15" fill="url(#ne)"/>
+      <circle cx="-4" cy="14" r="15" fill="url(#ne)"/>
+      <circle cx="16" cy="12" r="15" fill="url(#pr)"/>
+      <circle cx="0" cy="-2" r="15" fill="url(#pr)"/>
+    </g>
+    <!-- Électrons -->
+    <g>
+      <circle cx="250" cy="0" r="16" fill="url(#el)"/><circle cx="250" cy="0" r="5.5" fill="#FFFFFF"/>
+      <g transform="rotate(60)"><circle cx="-176" cy="55" r="16" fill="url(#el)"/><circle cx="-176" cy="55" r="5.5" fill="#FFFFFF"/></g>
+      <g transform="rotate(-60)"><circle cx="120" cy="-68" r="16" fill="url(#el)"/><circle cx="120" cy="-68" r="5.5" fill="#FFFFFF"/></g>
+    </g>
+  </g>
+
+  <!-- Onde progressive -->
+  <path d="M0 470 C 40 430, 80 430, 120 470 S 200 510, 240 470 S 320 430, 360 470 S 440 510, 480 470 S 560 430, 600 470 S 680 510, 720 470 S 800 430, 800 430" fill="none" stroke="url(#wave)" stroke-width="2.2" opacity=".7"/>
+
+  <!-- Particules -->
+  <g fill="#7FE6FA">
+    <circle cx="700" cy="150" r="3" opacity=".8"/><circle cx="742" cy="236" r="2" opacity=".6"/>
+    <circle cx="640" cy="560" r="2.5" opacity=".6"/><circle cx="330" cy="150" r="2" opacity=".5"/>
+    <circle cx="210" cy="560" r="2" opacity=".45"/><circle cx="760" cy="420" r="2.5" opacity=".55"/>
+  </g>
+</svg>

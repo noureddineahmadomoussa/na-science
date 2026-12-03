@@ -1,0 +1,28 @@
+{
+  "titre": "Gravitation universelle — exercices corrigés",
+  "niveau": "tc",
+  "matiere": "physique",
+  "chapitre": "La gravitation universelle",
+  "type": "exercice",
+  "date": "2026-11-24",
+  "description": "Calculer la force d'attraction Terre–Lune, puis l'intensité de la pesanteur à la surface et en altitude.",
+  "pdf": "",
+  "video": "",
+  "demo": true,
+  "visible": true,
+  "contenu": "",
+  "exercices": [
+    {
+      "titre": "Exercice 1 — Interaction Terre–Lune",
+      "donnees": "$M_T = 5,97 \\times 10^{24}$ kg ; $M_L = 7,35 \\times 10^{22}$ kg ; distance entre les centres d = $3,84 \\times 10^5$ km ; G = $6,67 \\times 10^{-11}$ N·m²·kg$^{-2}$.",
+      "enonce": "1. Calculer l'intensité F de la force d'attraction gravitationnelle exercée par la Terre sur la Lune.\n2. Donner les caractéristiques de la force $F_{T/L}$.",
+      "correction": "**1.** Conversion : d = $3,84 \\times 10^5$ km = $3,84 \\times 10^8$ m.\n\n$$ F = G \\cdot \\frac{M_T \\cdot M_L}{d^2} = 6,67 \\times 10^{-11} \\times \\frac{5,97 \\times 10^{24} \\times 7,35 \\times 10^{22}}{(3,84 \\times 10^8)^2} $$\n\n**F ≈ $1,98 \\times 10^{20}$ N**\n\n**2.** Caractéristiques de $F_{T/L}$ :\n\n- point d'application : le centre de la Lune ;\n- droite d'action : la droite qui joint les centres de la Terre et de la Lune ;\n- sens : de la Lune vers la Terre (force attractive) ;\n- intensité : F ≈ $1,98 \\times 10^{20}$ N."
+    },
+    {
+      "titre": "Exercice 2 — Intensité de la pesanteur",
+      "donnees": "$M_T = 5,97 \\times 10^{24}$ kg ; $R_T$ = 6370 km ; G = $6,67 \\times 10^{-11}$ N·m²·kg$^{-2}$.",
+      "enonce": "1. Calculer $g_0$, l'intensité de la pesanteur à la surface de la Terre.\n2. Calculer g à l'altitude h = $R_T$. Comparer avec $g_0$.\n3. Calculer le poids d'un corps de masse m = 2,0 kg à la surface de la Terre.",
+      "correction": "**1.** $R_T = 6,37 \\times 10^6$ m.\n\n$$ g_0 = G \\cdot \\frac{M_T}{R_T^2} = 6,67 \\times 10^{-11} \\times \\frac{5,97 \\times 10^{24}}{(6,37 \\times 10^6)^2} \\approx 9,81 \\text{ N/kg} $$\n\n**2.** À l'altitude h = $R_T$ : g = $G \\cdot \\frac{M_T}{(2R_T)^2} = \\frac{g_0}{4}$ ≈ **2,45 N/kg**. La pesanteur est quatre fois plus faible.\n\n**3.** P = m·$g_0$ = 2,0 × 9,81 ≈ **19,6 N**."
+    }
+  ]
+}

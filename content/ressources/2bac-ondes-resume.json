@@ -1,0 +1,15 @@
+{
+  "titre": "Les ondes mécaniques progressives — résumé",
+  "niveau": "2bac",
+  "matiere": "physique",
+  "chapitre": "Les ondes mécaniques progressives",
+  "type": "resume",
+  "date": "2026-11-22",
+  "description": "Définition d'une onde mécanique, ondes transversales et longitudinales, célérité et retard temporel.",
+  "pdf": "",
+  "video": "",
+  "demo": true,
+  "visible": true,
+  "contenu": "## 1. Définition\n\n:::definition\nUne **onde mécanique progressive** est le phénomène de propagation d'une perturbation dans un milieu matériel, **sans transport de matière** mais **avec transport d'énergie**.\n:::\n\n## 2. Ondes transversales et longitudinales\n\n| Type d'onde | Direction de la perturbation | Exemple |\n|---|---|---|\n| Transversale | Perpendiculaire à la direction de propagation | Onde le long d'une corde |\n| Longitudinale | Parallèle à la direction de propagation | Onde le long d'un ressort, onde sonore |\n\n## 3. Célérité\n\n$$ v = \\frac{d}{\\Delta t} $$\n> v en m/s ; d : distance parcourue par l'onde (m) ; Δt : durée (s)\n\nLa célérité dépend des propriétés du milieu de propagation.\n\n## 4. Retard temporel\n\nUn point M' situé à la distance MM' après M reproduit le mouvement de M avec un retard τ :\n\n$$ \\tau = \\frac{MM'}{v} \\qquad y_{M'}(t) = y_M(t - \\tau) $$",
+  "exercices": []
+}

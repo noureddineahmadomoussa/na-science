@@ -1,0 +1,15 @@
+{
+  "titre": "La concentration et les solutions électrolytiques — résumé",
+  "niveau": "1bac",
+  "matiere": "chimie",
+  "chapitre": "La concentration et les solutions électrolytiques",
+  "type": "resume",
+  "date": "2026-11-26",
+  "description": "Concentrations molaire et massique, dilution, dissolution d'un solide ionique et concentrations effectives des ions.",
+  "pdf": "/assets/docs/1bac-concentration-solutions-electrolytiques-resume.pdf",
+  "video": "",
+  "demo": true,
+  "visible": true,
+  "contenu": "## 1. Concentrations d'une solution\n\n$$ C = \\frac{n}{V} \\qquad C_m = \\frac{m}{V} \\qquad C_m = C \\cdot M $$\n> C en mol/L ; $C_m$ en g/L ; V : volume de la solution (L) ; M en g/mol\n\n## 2. Dilution\n\nLors d'une dilution, la quantité de matière de soluté se conserve :\n\n$$ C_0 \\cdot V_0 = C_1 \\cdot V_1 $$\n\n## 3. Dissolution d'un solide ionique dans l'eau\n\nElle se fait en trois étapes : **dissociation** du cristal, **solvatation** (hydratation) des ions par les molécules d'eau polaires, puis **dispersion** des ions dans la solution.\n\n### Exemple : le chlorure de calcium\n\n$$ CaC\\ell_2(s) \\rightarrow Ca^{2+}(aq) + 2\\,C\\ell^-(aq) $$\n\nPour une solution de concentration C en soluté apporté : **[$Ca^{2+}$] = C** et **[$C\\ell^-$] = 2C**.\nSi C = 0,10 mol/L, alors [$C\\ell^-$] = 0,20 mol/L.\n\n:::attention\n**À éviter :** confondre la concentration C du soluté apporté et la concentration effective d'un ion : il faut tenir compte des coefficients de l'équation de dissolution.\n:::",
+  "exercices": []
+}

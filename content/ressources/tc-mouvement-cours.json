@@ -1,0 +1,15 @@
+{
+  "titre": "Le mouvement : référentiel, trajectoire et vitesse",
+  "niveau": "tc",
+  "matiere": "physique",
+  "chapitre": "Le mouvement",
+  "type": "cours",
+  "date": "2026-11-10",
+  "description": "Relativité du mouvement, notion de référentiel, trajectoire, vitesse moyenne et vitesse instantanée, mouvement rectiligne uniforme.",
+  "pdf": "",
+  "video": "",
+  "demo": true,
+  "visible": true,
+  "contenu": "## 1. Relativité du mouvement\n\nUn passager assis dans un bus est **immobile par rapport au bus**, mais **en mouvement par rapport à la route**. Le mouvement d'un corps dépend donc du corps choisi comme référence.\n\n:::definition\n**Référentiel :** corps de référence par rapport auquel on étudie le mouvement, muni d'un repère d'espace et d'un repère de temps (une horloge).\n:::\n\nExemples : référentiel terrestre (le sol, un bâtiment), référentiel géocentrique (centre de la Terre), référentiel héliocentrique (centre du Soleil).\n\n## 2. Trajectoire\n\nLa **trajectoire** d'un point est l'ensemble des positions successives qu'il occupe au cours du temps. Elle peut être rectiligne, circulaire ou curviligne.\n\n## 3. Vitesse moyenne et vitesse instantanée\n\n$$ v_m = \\frac{d}{\\Delta t} $$\n> $v_m$ en m/s ; d : distance parcourue (m) ; Δt : durée du parcours (s)\n\nSur un enregistrement de positions $M_0$, $M_1$, $M_2$… séparées par la même durée τ, la vitesse instantanée au point $M_i$ est approchée par :\n\n$$ v_i \\approx \\frac{M_{i-1}M_{i+1}}{2\\tau} $$\n\n:::attention\n**À éviter :** oublier de convertir. 1 m/s = 3,6 km/h ; pour passer des km/h aux m/s, on divise par 3,6.\n:::\n\n## 4. Mouvement rectiligne uniforme\n\nUn mouvement est **rectiligne uniforme** si sa trajectoire est une droite et si sa vitesse reste constante. L'équation horaire s'écrit :\n\n$$ x(t) = v \\cdot t + x_0 $$\n> $x_0$ : abscisse à l'instant t = 0",
+  "exercices": []
+}

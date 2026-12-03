@@ -1,0 +1,22 @@
+{
+  "titre": "Décroissance radioactive — exercice corrigé",
+  "niveau": "2bac",
+  "matiere": "physique",
+  "chapitre": "Décroissance radioactive",
+  "type": "exercice",
+  "date": "2026-11-30",
+  "description": "Loi de décroissance radioactive appliquée à l'iode 131 : constante radioactive, fraction restante, durée de décroissance.",
+  "pdf": "",
+  "video": "",
+  "demo": true,
+  "visible": true,
+  "contenu": "",
+  "exercices": [
+    {
+      "titre": "Exercice — L'iode 131",
+      "donnees": "L'iode 131 est un noyau radioactif de demi-vie $t_{1/2}$ = 8,0 jours. On note $N_0$ le nombre de noyaux à t = 0. ln 2 ≈ 0,693 ; ln 100 ≈ 4,61.",
+      "enonce": "1. Rappeler la loi de décroissance radioactive.\n2. Calculer la constante radioactive λ (en j$^{-1}$).\n3. Quel pourcentage des noyaux initiaux reste-t-il après 24 jours ?\n4. Au bout de combien de temps ne reste-t-il que 1 % des noyaux initiaux ?",
+      "correction": "**1.** $N(t) = N_0 \\cdot e^{-\\lambda t}$\n\n**2.** $\\lambda = \\frac{\\ln 2}{t_{1/2}} = \\frac{0,693}{8,0}$ ≈ **$8,7 \\times 10^{-2}$ j$^{-1}$**\n\n**3.** 24 jours = 3 demi-vies, donc $\\frac{N}{N_0} = (\\frac{1}{2})^3 = \\frac{1}{8}$ = **12,5 %**.\n\n**4.** $\\frac{N}{N_0}$ = 0,01 ⇒ $e^{-\\lambda t}$ = 0,01 ⇒ $t = \\frac{\\ln 100}{\\lambda} = t_{1/2} \\cdot \\frac{\\ln 100}{\\ln 2} = 8,0 \\times \\frac{4,61}{0,693}$ ≈ **53 jours**."
+    }
+  ]
+}

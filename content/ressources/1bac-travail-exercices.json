@@ -1,0 +1,22 @@
+{
+  "titre": "Travail et puissance d'une force — exercice corrigé",
+  "niveau": "1bac",
+  "matiere": "physique",
+  "chapitre": "Travail et puissance d'une force",
+  "type": "exercice",
+  "date": "2026-11-28",
+  "description": "Un skieur descend une piste inclinée : travail du poids, de la réaction normale et des frottements, puis puissance moyenne.",
+  "pdf": "",
+  "video": "",
+  "demo": true,
+  "visible": true,
+  "contenu": "",
+  "exercices": [
+    {
+      "titre": "Exercice — Le skieur sur une piste inclinée",
+      "donnees": "Un skieur de masse m = 60 kg glisse de A vers B sur une piste rectiligne inclinée d'un angle α = 20° par rapport à l'horizontale. AB = 50 m ; g = 9,8 N/kg. Les frottements sont modélisés par une force f constante, opposée au mouvement, d'intensité f = 40 N. Le trajet AB dure Δt = 10 s.",
+      "enonce": "1. Faire le bilan des forces exercées sur le skieur.\n2. Calculer le travail du poids $W_{AB}(P)$. Est-il moteur ou résistant ?\n3. Que vaut le travail de la réaction normale $R_N$ ? Justifier.\n4. Calculer le travail de la force de frottement $W_{AB}(f)$.\n5. Calculer la puissance moyenne du poids pendant ce trajet.",
+      "correction": "**1.** Le skieur est soumis à son poids P, à la réaction normale $R_N$ de la piste et à la force de frottement f.\n\n**2.** Le skieur descend d'une hauteur h = AB·sin α :\n\n$$ W_{AB}(P) = m \\cdot g \\cdot AB \\cdot \\sin\\alpha = 60 \\times 9,8 \\times 50 \\times \\sin 20^\\circ \\approx 1,01 \\times 10^4 \\text{ J} $$\n\n$W_{AB}(P)$ > 0 : le travail du poids est **moteur**.\n\n**3.** $R_N$ est perpendiculaire au déplacement : $W_{AB}(R_N) = R_N \\cdot AB \\cdot \\cos 90^\\circ$ = **0 J**.\n\n**4.** f est opposée au déplacement : $W_{AB}(f) = f \\cdot AB \\cdot \\cos 180^\\circ$ = −40 × 50 = **$-2,0 \\times 10^3$ J** (travail résistant).\n\n**5.** $P_m = \\frac{W_{AB}(P)}{\\Delta t} = \\frac{1,01 \\times 10^4}{10}$ ≈ **$1,0 \\times 10^3$ W**.\n\n:::attention\n**À éviter :** écrire W(P) = m·g·AB. Seule la **dénivellation** h = AB·sin α compte pour le travail du poids.\n:::"
+    }
+  ]
+}

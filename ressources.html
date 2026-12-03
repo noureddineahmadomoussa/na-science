@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ressources pédagogiques — cours, fiches, exercices, devoirs | NA SCIENCE</title>
+<meta name="description" content="Recherchez et filtrez les ressources de physique-chimie par niveau, matière et chapitre : fiches de révision, PDF, séries d'exercices, devoirs, examens nationaux et vidéos.">
+<meta name="author" content="Prof. Noureddine Ahmadoumoussa">
+<meta name="theme-color" content="#0A1A3A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NA SCIENCE">
+<meta property="og:title" content="Ressources pédagogiques — cours, fiches, exercices, devoirs | NA SCIENCE">
+<meta property="og:description" content="Recherchez et filtrez les ressources de physique-chimie par niveau, matière et chapitre : fiches de révision, PDF, séries d'exercices, devoirs, examens nationaux et vidéos.">
+<meta property="og:image" content="assets/img/og-na-science.jpg">
+<link rel="icon" href="assets/img/icone-na.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/icone-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="ressources">
+<a class="skip" href="#main">Aller au contenu</a>
+<header id="site-header"></header>
+<main id="main">
+
+<section class="page-head"><div class="wrap">
+  <div class="crumbs"><a href="index.html">Accueil</a> › <span>Ressources</span></div>
+  <h1>Ressources pédagogiques</h1>
+  <p>Fiches de révision, documents PDF, séries d'exercices, devoirs surveillés, examens nationaux et vidéos.</p>
+</div></section>
+<section class="band"><div class="wrap">
+  <div class="search">
+    <label class="sr-only" for="q">Rechercher</label>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+    <input id="q" type="search" placeholder="Cours, chapitre, exercice…" autocomplete="off">
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Type de ressource"></div>
+  <button class="btn btn-line filters-toggle" id="filters-toggle" type="button" aria-expanded="false" aria-controls="filters">Filtres : niveau, matière, chapitre</button>
+  <div class="finder">
+    <aside class="filters" id="filters" aria-label="Filtres">
+      <h2>Filtrer</h2>
+      <div class="field"><label for="f-niveau">Niveau</label><select id="f-niveau"></select></div>
+      <div class="field"><label for="f-matiere">Matière</label><select id="f-matiere"><option value="">Physique et chimie</option><option value="physique">Physique</option><option value="chimie">Chimie</option></select></div>
+      <div class="field"><label for="f-chapitre">Chapitre</label><select id="f-chapitre"></select></div>
+      <label class="check"><input type="checkbox" id="f-pdf"> PDF téléchargeable uniquement</label>
+    </aside>
+    <div>
+      <div class="result-line"><span id="count" aria-live="polite"></span><button class="linkish" id="reset" type="button">Réinitialiser</button></div>
+      <div class="grid" id="results"></div>
+    </div>
+  </div>
+</div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="data/ressources.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

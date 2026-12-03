@@ -1,0 +1,15 @@
+{
+  "titre": "La gravitation universelle — résumé",
+  "niveau": "tc",
+  "matiere": "physique",
+  "chapitre": "La gravitation universelle",
+  "type": "resume",
+  "date": "2026-11-20",
+  "description": "Loi de la gravitation universelle, caractéristiques des forces d'interaction, poids d'un corps et variation de g avec l'altitude.",
+  "pdf": "/assets/docs/tc-gravitation-universelle-resume.pdf",
+  "video": "",
+  "demo": true,
+  "visible": true,
+  "contenu": "## 1. Loi de la gravitation universelle\n\nDeux corps A et B, de masses $m_A$ et $m_B$, à répartition de masse sphérique et dont les centres sont séparés par la distance d, exercent l'un sur l'autre des forces d'attraction :\n\n- de **même droite d'action** (la droite AB) ;\n- de **sens opposés** ;\n- de **même intensité** :\n\n$$ F_{A/B} = F_{B/A} = G \\cdot \\frac{m_A \\cdot m_B}{d^2} $$\n> G = $6,67 \\times 10^{-11}$ N·m²·kg$^{-2}$ (constante de gravitation) ; m en kg ; d en m ; F en N\n\n:::attention\n**À éviter :** d est la distance entre les **centres** des deux corps, exprimée en **mètres** (et non en km).\n:::\n\n## 2. Poids d'un corps\n\nAu voisinage de la Terre, le poids d'un corps est pratiquement égal à la force d'attraction gravitationnelle exercée par la Terre :\n\n$$ P = m \\cdot g $$\n> P en N ; m en kg ; g en N/kg\n\n### Intensité de la pesanteur\n\n$$ \\text{À la surface : } g_0 = G \\cdot \\frac{M_T}{R_T^2} \\qquad \\text{À l'altitude h : } g_h = G \\cdot \\frac{M_T}{(R_T + h)^2} $$\n\nL'intensité de la pesanteur **diminue quand l'altitude augmente**.",
+  "exercices": []
+}

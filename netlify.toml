@@ -1,0 +1,11 @@
+# NA SCIENCE — réglages Netlify
+# À chaque mise à jour, Netlify reconstruit la liste des ressources (data/ressources.js)
+# à partir des fiches de content/ressources/ (aucune installation, Node.js seul).
+[build]
+  command = "node scripts/construire-ressources.js"
+  publish = "."
+
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"

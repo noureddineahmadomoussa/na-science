@@ -1,0 +1,15 @@
+{
+  "titre": "Suivi temporel d'une transformation — vitesse de réaction",
+  "niveau": "2bac",
+  "matiere": "chimie",
+  "chapitre": "Suivi temporel d'une transformation chimique",
+  "type": "resume",
+  "date": "2026-11-12",
+  "description": "Méthodes de suivi, vitesse volumique de réaction, temps de demi-réaction et facteurs cinétiques.",
+  "pdf": "",
+  "video": "",
+  "demo": true,
+  "visible": true,
+  "contenu": "## 1. Méthodes de suivi temporel\n\n- Méthodes chimiques : dosages successifs de prélèvements après trempe ;\n- Méthodes physiques : mesure de la conductance, de la pression ou du volume d'un gaz dégagé.\n\n## 2. Vitesse volumique de réaction\n\n$$ v(t) = \\frac{1}{V} \\cdot \\frac{dx}{dt} $$\n> v en mol·L$^{-1}$·s$^{-1}$ ; x : avancement (mol) ; V : volume du mélange réactionnel (L)\n\nGraphiquement, $\\frac{dx}{dt}$ est le coefficient directeur de la tangente à la courbe x = f(t) à l'instant t. En général, la vitesse **diminue** au cours du temps car les concentrations des réactifs diminuent.\n\n## 3. Temps de demi-réaction\n\n:::definition\n$t_{1/2}$ est la durée nécessaire pour que l'avancement atteigne la moitié de sa valeur finale : $x(t_{1/2}) = \\frac{x_f}{2}$.\n:::\n\n## 4. Facteurs cinétiques\n\nLa vitesse de réaction augmente lorsque la **température** augmente ou lorsque les **concentrations initiales des réactifs** augmentent.",
+  "exercices": []
+}

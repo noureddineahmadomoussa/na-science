@@ -1,0 +1,28 @@
+{
+  "titre": "La quantité de matière — exercices corrigés",
+  "niveau": "tc",
+  "matiere": "chimie",
+  "chapitre": "La quantité de matière",
+  "type": "exercice",
+  "date": "2026-11-18",
+  "description": "Utiliser n = N/N_A, n = m/M et n = V/V_m sur des exemples simples (eau, dioxyde de carbone).",
+  "pdf": "",
+  "video": "",
+  "demo": true,
+  "visible": true,
+  "contenu": "## Rappel\n\n$$ n = \\frac{N}{N_A} \\qquad n = \\frac{m}{M} \\qquad n = \\frac{V}{V_m} \\text{ (gaz)} $$\n> $N_A = 6,02 \\times 10^{23}$ mol$^{-1}$ ; n en mol ; m en g ; M en g/mol ; V et $V_m$ en L et L/mol",
+  "exercices": [
+    {
+      "titre": "Exercice 1 — Un verre d'eau",
+      "donnees": "m(eau) = 9,0 g ; M(H) = 1 g/mol ; M(O) = 16 g/mol ; $N_A = 6,02 \\times 10^{23}$ mol$^{-1}$.",
+      "enonce": "1. Calculer la masse molaire M($H_2O$).\n2. Calculer la quantité de matière n d'eau.\n3. En déduire le nombre N de molécules d'eau.",
+      "correction": "**1.** M($H_2O$) = 2×M(H) + M(O) = 2×1 + 16 = **18 g/mol**.\n\n**2.** n = $\\frac{m}{M} = \\frac{9,0}{18}$ = **0,50 mol**.\n\n**3.** N = n·$N_A$ = 0,50 × $6,02 \\times 10^{23}$ = **$3,01 \\times 10^{23}$ molécules**."
+    },
+    {
+      "titre": "Exercice 2 — Un gaz : le dioxyde de carbone",
+      "donnees": "V($CO_2$) = 6,0 L ; volume molaire dans les conditions de l'expérience : $V_m$ = 24 L/mol ; M(C) = 12 g/mol ; M(O) = 16 g/mol.",
+      "enonce": "1. Calculer la quantité de matière n de $CO_2$.\n2. Calculer la masse m de ce gaz.",
+      "correction": "**1.** n = $\\frac{V}{V_m} = \\frac{6,0}{24}$ = **0,25 mol**.\n\n**2.** M($CO_2$) = 12 + 2×16 = 44 g/mol ; m = n·M = 0,25 × 44 = **11 g**."
+    }
+  ]
+}

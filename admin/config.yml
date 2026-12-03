@@ -1,0 +1,109 @@
+# ======================================================================
+#  NA SCIENCE — réglages de l'interface d'administration (/admin)
+#  Deux lignes à compléter UNE SEULE FOIS (voir le guide, étape 6) :
+#    repo         → votre-nom-github/na-science
+#    site_domain  → l'adresse Netlify de votre site, sans https://
+# ======================================================================
+backend:
+  name: github
+  repo: VOTRE-NOM-GITHUB/na-science      # ← à compléter
+  branch: brouillon                      # tout ce que vous enregistrez va d'abord dans le brouillon
+  site_domain: VOTRE-SITE.netlify.app    # ← à compléter
+  commit_messages:
+    create: "Ajout : {{slug}}"
+    update: "Modification : {{slug}}"
+    delete: "Suppression : {{slug}}"
+    uploadMedia: "Ajout du fichier : {{path}}"
+    deleteMedia: "Suppression du fichier : {{path}}"
+
+site_url: https://VOTRE-SITE.netlify.app   # ← à compléter (lien « voir le site »)
+logo_url: /assets/img/icone-na.svg
+
+# Les PDF envoyés depuis l'interface sont rangés ici :
+media_folder: assets/docs
+public_folder: /assets/docs
+
+# Noms de fichiers simples : sans accents ni espaces
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: "-"
+
+collections:
+  - name: ressources
+    label: Ressources
+    label_singular: Ressource
+    description: "Cours, résumés, fiches, exercices corrigés, devoirs, examens et vidéos. Tout ce que vous enregistrez apparaît d'abord dans l'aperçu du brouillon ; cliquez ensuite sur « Publier le site » (voir le guide)."
+    folder: content/ressources
+    format: json
+    extension: json
+    create: true
+    delete: true
+    identifier_field: titre
+    slug: "{{slug}}"
+    summary: "{{titre}}"
+    sortable_fields: [date, titre, niveau, type]
+    view_filters:
+      - { label: "Tronc Commun", field: niveau, pattern: "^tc$" }
+      - { label: "1ère Bac", field: niveau, pattern: "^1bac$" }
+      - { label: "2ème Bac", field: niveau, pattern: "^2bac$" }
+      - { label: "Physique", field: matiere, pattern: "physique" }
+      - { label: "Chimie", field: matiere, pattern: "chimie" }
+    view_groups:
+      - { label: "Niveau", field: niveau }
+      - { label: "Type", field: type }
+    fields:
+      - { label: "Titre", name: titre, widget: string,
+          hint: "Exemple : Travail et énergie cinétique — exercices corrigés" }
+      - label: "Niveau"
+        name: niveau
+        widget: select
+        options:
+          - { label: "Tronc Commun Scientifique", value: tc }
+          - { label: "1ère Bac Sciences", value: 1bac }
+          - { label: "2ème Bac Sciences", value: 2bac }
+      - label: "Matière"
+        name: matiere
+        widget: select
+        options:
+          - { label: "Physique", value: physique }
+          - { label: "Chimie", value: chimie }
+      - { label: "Chapitre", name: chapitre, widget: string,
+          hint: "Écrivez toujours le même nom pour un même chapitre (il sert au filtre « Chapitre »). Exemple : Travail et énergie cinétique" }
+      - label: "Type de ressource"
+        name: type
+        widget: select
+        options:
+          - { label: "Cours", value: cours }
+          - { label: "Résumé", value: resume }
+          - { label: "Fiche de révision", value: fiche }
+          - { label: "Exercices corrigés", value: exercice }
+          - { label: "Devoir et correction", value: devoir }
+          - { label: "Examen national", value: examen }
+          - { label: "Vidéo", value: video }
+      - { label: "Date", name: date, widget: datetime, time_format: false, format: "YYYY-MM-DD", default: "{{now}}",
+          hint: "Les ressources les plus récentes s'affichent en premier sur l'accueil." }
+      - { label: "Description courte", name: description, widget: text, required: false,
+          hint: "Une ou deux phrases affichées sur la carte de la ressource." }
+      - { label: "Document PDF", name: pdf, widget: file, required: false,
+          hint: "Facultatif. Le bouton « Télécharger le PDF » apparaîtra sur la page." }
+      - { label: "Vidéo YouTube", name: video, widget: string, required: false,
+          hint: "Facultatif. Collez le lien de la vidéo, par exemple https://www.youtube.com/watch?v=…" }
+      - { label: "Contenu du cours", name: contenu, widget: text, required: false,
+          hint: "Titres (##), listes (-), gras (**…**), formules ($…$ et $$…$$), encadrés (:::definition / :::attention). Aide-mémoire : /admin/aide.html" }
+      - label: "Exercices"
+        name: exercices
+        widget: list
+        required: false
+        label_singular: "exercice"
+        summary: "{{fields.titre}}"
+        hint: "Chaque exercice a ses données, son énoncé et sa correction (cachée derrière le bouton « Afficher la correction »)."
+        fields:
+          - { label: "Titre de l'exercice", name: titre, widget: string, hint: "Exemple : Exercice 1 — Étude du mouvement d'un skieur" }
+          - { label: "Données", name: donnees, widget: text, required: false, hint: "Affichées dans l'encadré jaune « Données »." }
+          - { label: "Énoncé (questions)", name: enonce, widget: text, required: false, hint: "Une question par ligne : 1. … puis 2. …" }
+          - { label: "Correction", name: correction, widget: text, required: false }
+      - { label: "Contenu de démonstration", name: demo, widget: boolean, default: false,
+          hint: "Activé : la ressource porte l'étiquette « Démo ». Laissez désactivé pour vos vrais contenus." }
+      - { label: "Visible sur le site", name: visible, widget: boolean, default: true,
+          hint: "Désactivez pour masquer temporairement la ressource sans la supprimer." }
