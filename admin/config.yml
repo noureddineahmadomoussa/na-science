@@ -6,9 +6,7 @@
 # ======================================================================
 backend:
   name: git-gateway
-  repo: noureddineahmadomoussa/na-science      # ← à compléter
   branch: brouillon                      # tout ce que vous enregistrez va d'abord dans le brouillon
-  site_domain: na-science.netlify.app    # ← à compléter
   commit_messages:
     create: "Ajout : {{slug}}"
     update: "Modification : {{slug}}"
