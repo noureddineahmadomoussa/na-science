@@ -5,7 +5,7 @@
 #    site_domain  → l'adresse Netlify de votre site, sans https://
 # ======================================================================
 backend:
-  name: github
+  name: git-gateway
   repo: noureddineahmadomoussa/na-science      # ← à compléter
   branch: brouillon                      # tout ce que vous enregistrez va d'abord dans le brouillon
   site_domain: na-science.netlify.app    # ← à compléter
