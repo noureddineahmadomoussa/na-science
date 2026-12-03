@@ -16,7 +16,7 @@ backend:
     uploadMedia: "Ajout du fichier : {{path}}"
     deleteMedia: "Suppression du fichier : {{path}}"
 
-site_url: https://VOTRE-SITE.netlify.app   # ← à compléter (lien « voir le site »)
+site_url: https://na-science.netlify.app   # ← à compléter (lien « voir le site »)
 logo_url: /assets/img/icone-na.svg
 
 # Les PDF envoyés depuis l'interface sont rangés ici :
